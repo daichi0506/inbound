@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Payke連携｜訪日客に見つけられる導線</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="/">
+          <div class="brand__mark">免税</div>
+          <div class="brand__text">
+            <div class="brand__title">JP Inbound</div>
+            <div class="brand__sub">JAPAN TAX FREE</div>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="グローバルナビ">
+          <a href="/">ホーム</a>
+          <a href="/menzei.html">免税LP</a>
+          <a href="/payke.html" aria-current="page">Payke</a>
+          <a href="/payment.html">Payment</a>
+          <a href="#contact">お問い合わせ</a>
+        </nav>
+
+        <div class="header__cta">
+          <a class="btn btn--ghost" href="/menzei.html">免税LPへ</a>
+          <a class="btn btn--primary" href="#contact">無料で相談</a>
+          <button
+            class="burger"
+            type="button"
+            data-burger
+            aria-label="メニュー"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="drawer" data-drawer>
+        <a href="/">ホーム</a>
+        <a href="/menzei.html">免税LP</a>
+        <a href="/payke.html" aria-current="page">Payke</a>
+        <a href="/payment.html">Payment</a>
+        <a href="#contact">お問い合わせ</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__wrap">
+            <div class="hero__inner" data-animate>
+              <span class="pill">Payke Integration</span>
+              <h1>
+                訪日客の「探す」に、<br /><span class="grad-text2"
+                  >あなたの店舗を出す</span
+                >。
+              </h1>
+              <p class="hero__sub">
+                “来店前”の検索タイミングに露出できるかで、選ばれ方が変わります。<br />
+                免税導入と同時に、集客導線まで整える設計です。
+              </p>
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="#flow">導線の流れ</a>
+                <a class="btn btn--ghost" href="#contact">資料請求</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="flow">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" data-animate>Payke導線（例）</h2>
+              <p class="section__lead" data-animate data-delay="80">
+                “検索→候補→来店→購買”を短くします。
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="card feature" data-animate>
+              <div class="feature__icon">🔍</div>
+              <h3>探す</h3>
+              <p>近くの免税店 / 商品情報を検索。</p>
+            </div>
+            <div class="card feature" data-animate data-delay="80">
+              <div class="feature__icon">📍</div>
+              <h3>見つける</h3>
+              <p>店舗が候補に出る → 来店の理由が増える。</p>
+            </div>
+            <div class="card feature" data-animate data-delay="160">
+              <div class="feature__icon">🛒</div>
+              <h3>買う</h3>
+              <p>言語不安が減り、購入/まとめ買いに繋がる。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="split">
+            <div class="card" style="padding: 28px" data-animate>
+              <h2 class="section__title" style="margin: 0 0 10px">
+                設計のポイント
+              </h2>
+              <p class="section__lead" style="margin: 0 0 16px">
+                “広告”ではなく“検索面”で出会う仕組み。
+              </p>
+              <div class="grid">
+                <div class="feature" data-animate data-delay="80">
+                  <div class="feature__icon">🧠</div>
+                  <h3>理解の支援</h3>
+                  <p>母国語表示で迷いを減らす → 滞在時間を増やす。</p>
+                </div>
+                <div class="feature" data-animate data-delay="140">
+                  <div class="feature__icon">⚡</div>
+                  <h3>意思決定を速く</h3>
+                  <p>店舗情報/免税対応が一目で分かるUIに寄せる。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card mock" data-animate data-delay="120">
+              <div class="badge-float">
+                来店前の<br /><span style="font-size: 22px">検索面</span>
+              </div>
+              <div class="mock__phone">
+                <div class="mock__screen">
+                  <div style="font-weight: 950; font-size: 16px">
+                    近くの免税店
+                  </div>
+                  <div style="opacity: 0.85; font-size: 12px; margin-top: 8px">
+                    あなたの店舗が候補に表示
+                  </div>
+                  <div
+                    style="
+                      margin-top: 14px;
+                      width: 100%;
+                      display: grid;
+                      gap: 8px;
+                    "
+                  >
+                    <div
+                      style="
+                        background: rgba(255, 255, 255, 0.14);
+                        border-radius: 14px;
+                        padding: 10px;
+                        font-size: 12px;
+                      "
+                    >
+                      店舗A（徒歩3分）
+                    </div>
+                    <div
+                      style="
+                        background: rgba(255, 255, 255, 0.18);
+                        border-radius: 14px;
+                        padding: 10px;
+                        font-size: 12px;
+                        border: 1px solid rgba(255, 255, 255, 0.22);
+                      "
+                    >
+                      あなたの店舗（徒歩5分）
+                    </div>
+                    <div
+                      style="
+                        background: rgba(255, 255, 255, 0.14);
+                        border-radius: 14px;
+                        padding: 10px;
+                        font-size: 12px;
+                      "
+                    >
+                      店舗C（徒歩8分）
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="contact">
+        <div class="container">
+          <div class="contact-card" data-animate>
+            <div class="contact-head">
+              <h2>Payke連携の相談 / 資料請求</h2>
+              <p>Contact Form 7 のフォームをここに埋め込みます。</p>
+            </div>
+            <div class="cf7-wrap">
+              <!-- WordPress: [contact-form-7 id="123" title="お問い合わせ"] -->
+              <div
+                class="card"
+                style="padding: 16px; border-radius: 16px; margin-top: 14px"
+              >
+                <small>※ここがCF7フォーム表示領域です</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div><small>© JP Inbound</small></div>
+        <div>
+          <small
+            ><a href="/menzei.html">免税LP</a> /
+            <a href="/payment.html">Payment</a></small
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JP Inbound｜免税×集客をモダンに</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ</a>
+
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="/">
+          <div class="brand__mark">免税</div>
+          <div class="brand__text">
+            <div class="brand__title">JP Inbound</div>
+            <div class="brand__sub">JAPAN TAX FREE</div>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="グローバルナビ">
+          <a href="/" aria-current="page">ホーム</a>
+          <a href="/menzei.html">免税LP</a>
+          <a href="/payke.html">Payke</a>
+          <a href="/payment.html">Payment</a>
+          <a href="#contact">お問い合わせ</a>
+        </nav>
+
+        <div class="header__cta">
+          <a class="btn btn--ghost" href="/menzei.html">LPを見る</a>
+          <a class="btn btn--primary" href="#contact">無料で相談</a>
+          <button
+            class="burger"
+            type="button"
+            data-burger
+            aria-label="メニュー"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="drawer" data-drawer>
+        <a href="/" aria-current="page">ホーム</a>
+        <a href="/menzei.html">免税LP</a>
+        <a href="/payke.html">Payke</a>
+        <a href="/payment.html">Payment</a>
+        <a href="#contact">お問い合わせ</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container">
+          <div class="hero__wrap">
+            <div class="hero__inner" data-animate>
+              <span class="pill">2026年制度改正に向けた設計</span>
+              <h1>
+                <span class="grad-text">免税</span>と<span class="grad-text2"
+                  >インバウンド集客</span
+                >を、<br />
+                “綺麗に”つなぐ。
+              </h1>
+              <p class="hero__sub">
+                免税運用の負担を減らしながら、訪日客に見つけられる導線までを一体化。<br />
+                menzei / payke / payment の各ページで詳しくご案内します。
+              </p>
+
+              <div class="hero__actions">
+                <a class="btn btn--primary" href="/menzei.html"
+                  >免税LP（メイン）</a
+                >
+                <a class="btn btn--ghost" href="/payke.html">Payke連携を見る</a>
+                <a class="btn btn--ghost" href="/payment.html"
+                  >Payment/還付フロー</a
+                >
+              </div>
+
+              <div class="hero__stats">
+                <div class="stat" data-animate data-delay="80">
+                  <div class="stat__k">導入〜運用</div>
+                  <div class="stat__v">
+                    <span data-count="0"></span><small>円設計</small>
+                  </div>
+                </div>
+                <div class="stat" data-animate data-delay="140">
+                  <div class="stat__k">サポート</div>
+                  <div class="stat__v">
+                    <span data-count="365"></span><small>日</small>
+                  </div>
+                </div>
+                <div class="stat" data-animate data-delay="200">
+                  <div class="stat__k">集客導線</div>
+                  <div class="stat__v">
+                    <span data-count="500"></span><small>万ユーザー規模</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <h2 class="section__title" data-animate>ページ案内</h2>
+              <p class="section__lead" data-animate data-delay="80">
+                迷わせない導線。まずは目的に近いページへ。
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid--3">
+            <a
+              class="card feature feature--accent"
+              href="/menzei.html"
+              data-animate
+            >
+              <div class="feature__icon">🧾</div>
+              <h3>免税LP（menzei）</h3>
+              <p>
+                添付LPを踏襲し、見た目と体験をアップデートしたメインページ。
+              </p>
+            </a>
+
+            <a
+              class="card feature"
+              href="/payke.html"
+              data-animate
+              data-delay="80"
+            >
+              <div class="feature__icon">📱</div>
+              <h3>Payke連携（payke）</h3>
+              <p>訪日客の“検索と来店”を伸ばす導線を、数字と流れで説明。</p>
+            </a>
+
+            <a
+              class="card feature"
+              href="/payment.html"
+              data-animate
+              data-delay="160"
+            >
+              <div class="feature__icon">💳</div>
+              <h3>Payment（payment）</h3>
+              <p>リファンド/還付・決済の体験を、店舗側/顧客側の視点で整理。</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact (CF7) -->
+      <section class="section section--contact" id="contact">
+        <div class="container">
+          <div class="contact-card" data-animate>
+            <div class="contact-head">
+              <h2>無料で相談する / 資料請求</h2>
+              <p>
+                Contact Form 7 をここに差し込みます（下はショートコード例）。
+              </p>
+            </div>
+            <div class="cf7-wrap">
+              <!-- WordPress: [contact-form-7 id="123" title="お問い合わせ"] -->
+              <div
+                class="card"
+                style="padding: 16px; border-radius: 16px; margin-top: 14px"
+              >
+                <small>※ここがCF7フォーム表示領域です</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <div class="brand" style="margin-bottom: 10px">
+            <div class="brand__mark">免税</div>
+            <div class="brand__text">
+              <div class="brand__title">JP Inbound</div>
+              <div class="brand__sub">JAPAN TAX FREE</div>
+            </div>
+          </div>
+          <small>© JP Inbound. All rights reserved.</small>
+        </div>
+        <div>
+          <small>
+            〒136-0071 東京都江東区（例）<br />
+            TEL: <a href="tel:03-0000-0000">03-0000-0000</a><br />
+            Mail: <a href="mailto:info@example.com">info@example.com</a>
+          </small>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
